@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MC Gwil | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: lightblue;
+    }
+  </style>
+  <script>
+    function toggleProject(id) {
+      const el = document.getElementById(id);
+      el.classList.toggle("hidden");
+    }
+    function toggleSkill(id) {
+      const el = document.getElementById(id);
+      el.classList.toggle("hidden");
+    }
+  </script>
+</head>
+<body class="text-gray-900">
+
+  <!-- Header -->
+  <header class="p-6 bg-white shadow-md text-center">
+    <h1 class="text-4xl font-bold">MC Gwil</h1>
+    <p class="text-lg mt-2">Aspiring Tech Enthusiast | Learner | Builder</p>
+  </header>
+
+  <!-- Motivational Description -->
+  <section class="p-8 text-center">
+    <p class="text-xl font-semibold max-w-2xl mx-auto">
+       Technology is not just about tools, it’s about solving real problems, 
+      creating impact, and learning every single day. This portfolio is a reflection of my journey."
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="p-8 bg-white rounded-2xl shadow-md max-w-6xl mx-auto mb-8">
+    <h2 class="text-3xl font-bold text-center mb-6">Skills</h2>
+    <p class="text-center text-lg mb-6">
+       Every skill I learn opens a new door, here are the areas I’m exploring and building.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Skill: Data Analysis -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold mb-3">Data Analysis</h3>
+        <button onclick="toggleSkill('dataAnalysis')" class="text-blue-600 font-medium hover:underline">
+          View Details
+        </button>
+        <div id="dataAnalysis" class="hidden mt-3 text-sm">
+          <ul class="list-disc list-inside text-left">
+            <li>Data Cleaning & Transformation</li>
+            <li>Exploratory Data Analysis (EDA)</li>
+            <li>Visualization using Excel, Python, Power BI</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Skill: Data Entry -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold mb-3">Data Entry</h3>
+        <button onclick="toggleSkill('dataEntry')" class="text-blue-600 font-medium hover:underline">
+          View Details
+        </button>
+        <div id="dataEntry" class="hidden mt-3 text-sm">
+          <ul class="list-disc list-inside text-left">
+            <li>Fast and Accurate Typing</li>
+            <li>MS Excel & Google Sheets</li>
+            <li>Database Record Updating</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Skill: Database -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow-lg text-center">
+        <h3 class="text-xl font-semibold mb-3">Database</h3>
+        <button onclick="toggleSkill('database')" class="text-blue-600 font-medium hover:underline">
+          View Details
+        </button>
+        <div id="database" class="hidden mt-3 text-sm">
+          <ul class="list-disc list-inside text-left">
+            <li>MySQL & PostgreSQL</li>
+            <li>Database Design & Normalization</li>
+            <li>SQL Queries (CRUD, Joins)</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="p-8 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-6">Projects</h2>
+    <p class="text-center text-lg mb-6">
+       Every project is an opportunity to transform ideas into working solutions.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- Project: E-Visa System -->
+      <div class="p-6 bg-white rounded-xl shadow-lg">
+        <h3 class="text-2xl font-semibold mb-3">E-Visa System</h3>
+        <button onclick="toggleProject('visaDetails')" class="text-blue-600 font-medium hover:underline">
+          View Project
+        </button>
+        <div id="visaDetails" class="hidden mt-3 text-sm">
+          <p><strong>Attributes:</strong> Applicant Info, Document Upload, Approval Workflow</p>
+          <p><strong>Functionalities:</strong> Online Application, Status Tracking, Admin Review</p>
+        </div>
+      </div>
+
+      <!-- Project: Student Management System -->
+      <div class="p-6 bg-white rounded-xl shadow-lg">
+        <h3 class="text-2xl font-semibold mb-3">Student Management System</h3>
+        <button onclick="toggleProject('studentDetails')" class="text-blue-600 font-medium hover:underline">
+          View Project
+        </button>
+        <div id="studentDetails" class="hidden mt-3 text-sm">
+          <p><strong>Attributes:</strong> Student Records, Courses, Grades</p>
+          <p><strong>Functionalities:</strong> Enrollment, Attendance, Performance Tracking</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="p-6 bg-white text-center shadow-inner">
+    <p>📧 mcgwilmaliith@gmail.com | 📱 WhatsApp: 0740808494</p>
+    <p class="mt-2 text-sm">&copy; 2025 MC Gwil. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
